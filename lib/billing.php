@@ -274,7 +274,7 @@ function kop_to_str($kop)
  *
  * Для каждого клиента сравнивает сумму текущего счёта («до») с суммой по новому правилу («после»)
  * и определяет, что сделает применение: create / recalculate / keep.
- * Возвращает массив, готовый для json_out (формат описан в billing_preview_structure.php).
+ * Возвращает массив, готовый для json_out.
  */
 function billing_preview_data($period)
 {
